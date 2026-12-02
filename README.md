@@ -56,8 +56,7 @@
 
 <br/>
 
-![Suricata](https://img.shields.io/badge/Suricata-ED2224?style=for-the-badge&logo=suricata&logoColor=white)
-![Snort](https://img.shields.io/badge/Snort-000000?style=for-the-badge&logo=snort&logoColor=white)
+iocs
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Sysmon](https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![SIEM](https://img.shields.io/badge/SIEM-00599C?style=for-the-badge&logo=siem&logoColor=white)
