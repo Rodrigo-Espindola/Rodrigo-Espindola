@@ -1,7 +1,8 @@
 
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1200&color=00FF00&center=true&vCenter=true&width=700&height=65&lines=Cybersecurity+Defense+Architecture;SIEM+%7C+Active+Directory+%7C+Network+Security;Detection+%7C+Investigation+%7C+Protection" alt="Cybersecurity Defense Architecture" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1200&color=00FF00&center=true&vCenter=true&width=700&height=65&lines=Arquitetura+de+Defesa+Cibern%C3%A9tica;SIEM+%7C+Active+Directory+%7C+Seguran%C3%A7a+de+Redes;Detec%C3%A7%C3%A3o+%7C+Investiga%C3%A7%C3%A3o+%7C+Prote%C3%A7%C3%A3o" alt="Arquitetura de Defesa Cibernética" />
 
 # 🛡️ Arquitetura de Defesa Cibernética
 
