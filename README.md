@@ -1,30 +1,29 @@
- <div align="center">
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FF00&center=true&vCenter=true&width=600&height=70&lines=Defesa+Cibernetica+%26+Dados+Seguros;Arquitetura+de+Defesa%7C+IAM+%7C+PKI" alt="Texto animado: Defesa Cibernética e Dados Seguros" />
-  </a>
 
-  <br/>
+\<div align="center">
 
-  <h2>🛡️ Tríade de Proteção em Camadas</h2>
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=00FF00&center=true&vCenter=true&width=700&height=80&lines=Arquitetura+de+Defesa+Cibern%C3%A9tica;SIEM+%7C+Active+Directory+%7C+Network+Security;Detec%C3%A7%C3%A3o+%7C+Investiga%C3%A7%C3%A3o+%7C+Prote%C3%A7%C3%A3o](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=27\&pause=1000\&color=00FF00\&center=true\&vCenter=true\&width=700\&height=80\&lines=Arquitetura+de+Defesa+Cibern%C3%A9tica;SIEM+%7C+Active+Directory+%7C+Network+Security;Detec%C3%A7%C3%A3o+%7C+Investiga%C3%A7%C3%A3o+%7C+Prote%C3%A7%C3%A3o)" alt="Arquitetura de Defesa Cibernética" /> \</a>
 
-  <p><i>Arquitetura de Defesa · Gestão de Identidades e Acessos · Dados Seguros</i></p>
+\<br/>
 
-</div>
+\<h2>🛡️ Arquitetura de Defesa e Segurança de Infraestrutura\</h2>
 
-<br/>
+\<p>\<i>Monitoramento · Segurança de Active Directory · Inspeção de Redes · Proteção de Ambientes Corporativos\</i>\</p>
 
-| 🛡️ Arquitetura de Defesa | 🔑 IAM | 🔐 PKI & Criptografia |
-|:---:|:---:|:---:|
-| *Detecção · Investigação · Resposta* | *Identidades · Acessos · Autorização* | *Certificados · Confiança · Dados Seguros* |
-| **[SIEM Management](https://github.com/Rodrigo-Espindola/01-SIEM-Manegement)** | **[Identity & Access Management](https://github.com/Rodrigo-Espindola/04-Gestao-de-Identidade-e-Acesso/tree/main/01-Criação%20e%20Organização%20de%20Identidades)** | **[Public Key Infrastructure](https://github.com/Rodrigo-Espindola/07-Infraestrutura-de-chave-publica)** |
-| Simulações, detecções e cenários de investigação. | Gerenciamento do ciclo de vida das identidades, contas e permissões de acesso. | Hierarquias de autoridades certificadoras, emissão, validação e gerenciamento de certificados digitais. |
-| **[Host Threat & Response](https://github.com/Rodrigo-Espindola/02-Host-Threat-and-Response)** | **[Authentication & Access Control](https://github.com/Rodrigo-Espindola/04-Gestao-de-Identidade-e-Acesso/blob/main/02-Diret%C3%B3rios%20e%20Autentica%C3%A7%C3%A3o)** | **[Cryptography & Secure Communications](https://github.com/Rodrigo-Espindola/08-Criptografia-e-comunicacoes-seguras)** |
-| Playbooks de contenção e resposta no host. | Autenticação, MFA, políticas de acesso e controle de permissões. | Fundamentos criptográficos, gerenciamento de chaves, assinaturas digitais, TLS e mTLS. |
-| **[Zoneamento de Inspeção de Rede](https://github.com/Rodrigo-Espindola/03-Network-Inspection-Zoning)** | **[Privileged Access Management](https://github.com/Rodrigo-Espindola/04-Gestao-de-Identidade-e-Acesso/blob/main/03-Gestão%20de%20Contas%20Privilegiadas)** | |
-| Mapeamento do escopo de rede e inspeção de tráfego. | Controle de acessos privilegiados, proteção de credenciais administrativas e auditoria de operações. | |
-<br/>
+\</div>
 
+\<br/>
+
+|                                                                                                                 🛡️ Arquitetura de Defesa Cibernética                                                                                                                |
+| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|                                                                                            [**SIEM Management**](https://github.com/Rodrigo-Espindola/01-SIEM-Manegement)                                                                                            |
+|                                                        Monitoramento de eventos de segurança, análise de logs, correlação de alertas e desenvolvimento de cenários de detecção e investigação utilizando SIEM.                                                       |
+|                                                                                                       [**Active Directory Security**](LINK_DO_NOVO_REPOSITORIO)                                                                                                      |
+| Administração e proteção de ambientes Active Directory, com foco em boas práticas de produção, gerenciamento de identidades, hardening, segurança de autenticação, delegação, privilégios e auditoria. Estudos práticos e laboratórios orientados pelo Hack The Box. |
+|                                                                                [**Zoneamento e Inspeção de Rede**](https://github.com/Rodrigo-Espindola/03-Network-Inspection-Zoning)                                                                                |
+|                                                       Mapeamento e segmentação de ambientes de rede, definição de zonas de segurança, inspeção de tráfego e análise dos fluxos de comunicação entre segmentos.                                                       |
+
+\<br/>
 
 
 ---
