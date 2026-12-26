@@ -16,7 +16,7 @@
 |:---|:---|
 | **[SIEM Management](https://github.com/Rodrigo-Espindola/01-SIEM-Manegement)** | Monitoramento, análise de logs, correlação de eventos e investigação de incidentes. |
 | **[Segurança do Active Directory](https://github.com/Rodrigo-Espindola/02-Seguranca-do-Active-Directory)** | Administração, hardening, gerenciamento de privilégios, autenticação e boas práticas de segurança em ambientes Active Directory. |
-| **[Ánalise de Rede](https://github.com/Rodrigo-Espindola/03-Network-Analysis)** | Segmentação de redes, zonas de segurança e inspeção de tráfego. |
+| **[Análise de Rede](https://github.com/Rodrigo-Espindola/03-Network-Analysis)** | Segmentação de redes, zonas de segurança e inspeção de tráfego. |
 
 
 ---
